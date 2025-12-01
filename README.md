@@ -44,6 +44,8 @@ The Shortcut does:
 Shortcut link:  
 https://www.icloud.com/shortcuts/04122656d6644e99aec327aabbc424d4
 
+![alt text](image.png)
+
 ---
 
 ### 2. **Google Apps Script backend**
